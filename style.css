@@ -3,9 +3,9 @@
     margin: 0;
     padding: 0;
 }
-
+ 
 body {
-    min-height: 600px;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -13,7 +13,7 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #17302b;
 }
-
+ 
 main {
     width: min(90vw, 360px);
     text-align: center;
@@ -22,17 +22,17 @@ main {
     border-radius: 10px;
     padding: 30px;
 }
-
+ 
 header h2 {
     font-size: 32px;
     margin-bottom: 8px;
 }
-
+ 
 section p {
     font-size: 18px;
     margin-bottom: 16px;
 }
-
+ 
 article {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -41,28 +41,24 @@ article {
     background: #1f3a35;
     border-radius: 16px;
 }
-
+ 
 .dobozok {
+    aspect-ratio: 1 / 1;
     display: flex;
     justify-content: center;
     align-items: center;
     background: #20574d;
     border-radius: 10px;
 }
-
+ 
+ 
+ 
 .dobozok p {
     font-size: 56px;
     font-weight: 800;
+    color: #ffffff;
 }
-
-#kek p {
-    color: #5bb4ff;
-}
-
-#piros p {
-    color: #ff6b6b;
-}
-
+ 
 footer p {
     display: inline-block;
     margin-top: 20px;
@@ -71,4 +67,8 @@ footer p {
     color: #2a1d00;
     font-weight: 700;
     border-radius: 1000px;
+}
+ 
+footer p:hover {
+    background: #e5a835;
 }
